@@ -2,6 +2,8 @@
 
 # XiuyuanAI Video Skill
 
+[![工具许可：MIT](https://img.shields.io/badge/License-MIT-287D63.svg)](LICENSE)
+
 **修远（XiuyuanAI）**　·　首个公开版 `v1.0.0`　｜　[GitHub](https://github.com/xiuyuanAI)　·　[B 站](https://space.bilibili.com/3546929269049546)　·　[抖音](https://www.douyin.com/user/MS4wLjABAAAAy7CtoqfR2hhHkkaEqb83NDAOZ13IyXN67owR4cTtARQ)　·　[X](https://x.com/xiuyuanAI)
 
 把一篇中文解说稿做成带旁白、字幕和动画的横屏视频。你可以带着一个选题开始，也可以拿着已有脚本，直接和 AI 讨论怎么把其中一句话画出来。
@@ -86,3 +88,13 @@ python3 xiuyuanAI-video-skill/scripts/tools/new_series.py 高铁科普
 ## 制作手册
 
 [项目启动问卷](references/开工问卷.md) · [制作流程](references/制作流程.md) · [画风与镜头](references/画风与镜头.md) · [踩坑清单](references/踩坑清单.md) · [AI 执行指引](SKILL.md)
+
+## 开源许可与素材版权
+
+**工具与文档**采用 [MIT 许可证](LICENSE)，包括 Skill 指令、制作手册、渲染工具、通用模板和示例工程代码。你可以使用、修改、分发和商用。复制或分发这些内容的全部或实质性部分时，请保留版权声明和 MIT 许可声明。
+
+**原创内容与品牌素材**由修远（XiuyuanAI）保留版权。原创视频、示例解说稿、分镜表、发布文案、`docs/images/` 下的展示图片与动图，以及「修远」水印等品牌素材均不在 MIT 授权范围内。如需转载或改编，请先联系作者取得授权。
+
+**随附字体**沿用 SIL Open Font License 1.1，详见[黑体许可](assets/fonts/sans/package/LICENSE)和[宋体许可](assets/fonts/serif/package/LICENSE)。
+
+用这套工具制作自己的视频，无需在成片中署名 XiuyuanAI。使用第三方照片、音频等素材时，请遵守各自的授权条款。
