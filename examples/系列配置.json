@@ -1,0 +1,12 @@
+{
+ "series": "中国铁路 150 年 · 从吴淞铁路到复兴号",
+ "theme": "浅色工程图纸",
+ "modules": ["trains", "bjsh_chart"],
+ "author": "修远",
+ "seal": "修远",
+ "credits": [["制作", "修远"], ["撰稿与资料整理", "修远"], ["配音", "AI 语音合成"], ["资料来源", "见视频简介"]],
+ "copyright": "© 2026 修远 · 未经授权禁止转载",
+ "voice": {"provider": "cartesia", "model": "sonic-3.5", "language": "zh-CN", "voice": "默认音色", "speed": 1.1},
+ "charsPerMinute": 330,
+ "说明": "第 15 集制作时的设置（语速当时是 1.1）。用工具包 v2.0 重跑这两批时，把本文件放到 制作工具/ 下。"
+}

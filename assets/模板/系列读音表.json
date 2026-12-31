@@ -1,0 +1,6 @@
+{
+ "说明": "本系列专有的读法替换（人名、地名、术语）。格式同 skill 的 scripts/读音表.json：scope=series 每批自动套用，scope=ep 只记录。新读法先写进本批 batch.json 的 tts.extra，第二次用到再搬进这里。",
+ "entries": [
+  {"from": "示例原文", "to": "示例读法", "scope": "ep", "note": "删掉这条，换成本系列的"}
+ ]
+}

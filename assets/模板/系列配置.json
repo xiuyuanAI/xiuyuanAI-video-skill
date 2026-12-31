@@ -1,0 +1,12 @@
+{
+ "series": "系列名 · 副标题",
+ "theme": "浅色工程图纸",
+ "modules": [],
+ "author": "署名",
+ "seal": "署名",
+ "credits": [["制作", "署名"], ["撰稿与资料整理", "署名"], ["配音", "AI 语音合成"], ["资料来源", "见视频简介"]],
+ "copyright": "© 2026 署名 · 未经授权禁止转载",
+ "voice": {"provider": "cartesia", "model": "sonic-3.5", "language": "zh-CN", "voice": "默认音色", "speed": 1.155},
+ "charsPerMinute": 345,
+ "说明": "放在 <系列>/制作工具/系列配置.json。theme 填 scripts/主题/ 下的文件夹名；modules 填 scene/扩展/ 下要整季启用的模块（trains / china_map / bjsh_chart），单批要用的写在 batch.json 的 modules；seal 是署名页印章（1 或 2 个字，留空就不画）。voice 和 charsPerMinute 只是记录，合成时照这里填参数。"
+}

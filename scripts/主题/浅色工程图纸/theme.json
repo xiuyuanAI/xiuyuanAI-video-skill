@@ -1,0 +1,37 @@
+{
+ "name": "浅色工程图纸",
+ "说明": "米白描图纸底、墨线、信号红强调；双线图框 + 顶部章节进度条（当前一节红线走进度）。第一次用于《中国铁路 150 年》（2026-11，当时用右上角标题栏）；2026-11-22 特辑起改为顶部章节条。",
+ "palette": {
+  "bg": "#E9E8E1",
+  "surface": "#F3F2EC",
+  "ink": "#1F262B",
+  "sub": "#737A7E",
+  "accent": "#C23B2E",
+  "accent2": "#3F6B5C",
+  "mute": "#9A9EA0"
+ },
+ "fonts": {
+  "sans": {
+   "family": "Noto Sans SC",
+   "weight": 500,
+   "css": "fonts/sans/package/500.css"
+  },
+  "serif": {
+   "family": "Noto Serif SC",
+   "weight": 400,
+   "css": "fonts/serif/package/400.css"
+  }
+ },
+ "frame": "double",
+ "titleBlock": false,
+ "subtitleMax": 27,
+ "规则": [
+  "accent 只给本镜头的主角（当前线路、关键数字），一镜只指一个东西",
+  "accent2 给第二层信息、对比项",
+  "不用渐变底、霓虹外发光、大面积蓝紫",
+  "示意画面盖「示意」章或注小字",
+  "人物不画写实人像：不出现、灰色剪影或姓名卡"
+ ],
+ "nav": "chapters",
+ "navY": 96
+}

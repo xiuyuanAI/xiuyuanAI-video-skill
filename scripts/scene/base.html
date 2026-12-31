@@ -1,0 +1,21 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- {{BANNER}} -->
+{{FONTCSS}}
+<style>
+html,body{margin:0;width:{{W}}px;height:{{H}}px;overflow:hidden;background:{{BG}}}
+svg,img{position:absolute;left:0;top:0}
+#map{left:80px;top:100px;width:1189px;height:840px;opacity:0;box-shadow:0 0 0 1.5px {{INK}}}
+#tk{opacity:0;transform-origin:0 0}
+#pre{position:absolute;left:0;top:0;width:10px;height:10px;overflow:hidden;opacity:0;font-size:20px}
+</style></head>
+<body>
+<svg id="bg" width="{{W}}" height="{{H}}"></svg>
+{{IMAGES}}
+<svg id="fg" width="{{W}}" height="{{H}}"></svg>
+<div id="pre"></div>
+<script src="cues.js"></script>
+<script src="txt.js"></script>
+<script>
+{{SCRIPT}}
+</script></body></html>
